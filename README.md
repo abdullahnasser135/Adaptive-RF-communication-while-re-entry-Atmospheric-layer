@@ -12,7 +12,7 @@ The supplied presentation is retained unchanged. The notebook was updated to use
 - Adaptive transmitter range: 2-30 GHz
 - Adaptive safety margin: 1 GHz above the modeled plasma cutoff
 
-`Adaptive RF Communication During Re-entry.pdf` is the original presentation, included unchanged as the project reference.
+The original presentation remains unchanged and serves as the project reference.
 
 `TARGET_PEAK_NE` is a calibration target, not a measured value. The notebook solves the trajectory/electron-density ODE repeatedly to calibrate the representative ionization-source coefficient (`Q0`) to that target. It then evaluates cutoff frequency, collisional attenuation, fixed-carrier blackout, and adaptive tracking.
 
